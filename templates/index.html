@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Philippine History Chatbot</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}" />
+</head>
+<body>
+    <main class="layout">
+        <section class="info-card">
+            <p class="badge">Philippine History Chatbot</p>
+            <h1>Ask about Philippine History</h1>
+            <p class="subtitle">
+                This chatbot can answer questions about heroes, colonization, revolutions,
+                presidents, World War II, Martial Law, EDSA, and more.
+            </p>
+            <p class="topic-count"><strong>{{ topic_count }}</strong> history topics available.</p>
+
+            <div class="bot-profile-card">
+                <div class="profile-heading">
+                    <span class="avatar profile-avatar">PH</span>
+                    <div>
+                        <h2>Philippine History Bot</h2>
+                        <p class="bot-status"><span></span> Online</p>
+                        <p>Helps answer Philippine History questions.</p>
+                        <p>{{ topic_count }} topics available.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="quick-buttons">
+                <button onclick="sendQuick('Who is Jose Rizal?')">Jose Rizal</button>
+                <button onclick="sendQuick('What is the Katipunan?')">Katipunan</button>
+                <button onclick="sendQuick('What happened in EDSA People Power?')">EDSA</button>
+                <button onclick="sendQuick('Show topics')">Show Topics</button>
+            </div>
+        </section>
+
+        <section class="chat-card">
+            <header class="chat-header">
+                <div>
+                    <h2>History Chat</h2>
+                    <p>Ask about Philippine History topics</p>
+                </div>
+                <div class="chat-actions">
+                    <button type="button" onclick="requestClearChat()">Clear Chat</button>
+                    <button type="button" onclick="requestNewChat()">New Chat</button>
+                </div>
+            </header>
+
+            <div id="messages" class="messages">
+                <div class="message-row bot">
+                    <span class="avatar message-avatar">PH</span>
+                    <div class="message bot">
+                        Hi! Ask me about Philippine History. Example: "Who is Lapu-Lapu?" or "What is the Katipunan?"
+                    </div>
+                </div>
+            </div>
+
+            <form id="chat-form" class="composer">
+                <input id="message-input" type="text" autocomplete="off" placeholder="Ask a Philippine History question..." />
+                <button id="send-button" type="submit">Send</button>
+            </form>
+        </section>
+    </main>
+
+    <div id="confirm-modal" class="modal" aria-hidden="true">
+        <div class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+            <h2 id="modal-title">Confirm Action</h2>
+            <p id="modal-message">Are you sure?</p>
+            <div class="modal-actions">
+                <button type="button" class="secondary-button" onclick="closeModal()">Cancel</button>
+                <button type="button" class="danger-button" onclick="confirmModalAction()">Confirm</button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const form = document.getElementById('chat-form');
+        const input = document.getElementById('message-input');
+        const sendButton = document.getElementById('send-button');
+        const quickButtons = document.querySelectorAll('.quick-buttons button');
+        const messages = document.getElementById('messages');
+        const modal = document.getElementById('confirm-modal');
+        const modalTitle = document.getElementById('modal-title');
+        const modalMessage = document.getElementById('modal-message');
+        let pendingAction = null;
+        let isWaitingForBot = false;
+        const welcomeMessage = 'Hi! Ask me about Philippine History. Example: "Who is Lapu-Lapu?" or "What is the Katipunan?"';
+
+        function addMessage(text, type) {
+            const row = document.createElement('div');
+            row.className = `message-row ${type}`;
+
+            if (type === 'bot') {
+                const avatar = document.createElement('span');
+                avatar.className = 'avatar message-avatar';
+                avatar.textContent = 'PH';
+                row.appendChild(avatar);
+            }
+
+            const div = document.createElement('div');
+            div.className = `message ${type}`;
+            div.textContent = text;
+            row.appendChild(div);
+            messages.appendChild(row);
+            messages.scrollTop = messages.scrollHeight;
+            return row;
+        }
+
+        function clearSuggestionRows() {
+            messages.querySelectorAll('.suggestion-row').forEach(row => row.remove());
+        }
+
+        function addSuggestionButtons(suggestions) {
+            const usefulSuggestions = suggestions.filter(item => item.label || item.topic_title);
+            if (usefulSuggestions.length === 0) return;
+
+            const row = document.createElement('div');
+            row.className = 'message-row bot suggestion-row';
+
+            const avatar = document.createElement('span');
+            avatar.className = 'avatar message-avatar';
+            avatar.textContent = 'PH';
+
+            const wrap = document.createElement('div');
+            wrap.className = 'suggestion-buttons';
+
+            usefulSuggestions.forEach(item => {
+                const button = document.createElement('button');
+                const label = item.label || item.topic_title;
+                button.type = 'button';
+                button.textContent = label;
+                button.addEventListener('click', function() {
+                    sendMessage(item.query || label);
+                });
+                wrap.appendChild(button);
+            });
+
+            row.appendChild(avatar);
+            row.appendChild(wrap);
+            messages.appendChild(row);
+            messages.scrollTop = messages.scrollHeight;
+        }
+
+        function addTypingBubble() {
+            const row = document.createElement('div');
+            row.className = 'message-row bot typing-row';
+
+            const avatar = document.createElement('span');
+            avatar.className = 'avatar message-avatar';
+            avatar.textContent = 'PH';
+
+            const bubble = document.createElement('div');
+            bubble.className = 'message bot typing-bubble';
+            bubble.innerHTML = '<span>History Bot is typing</span><span class="typing-dots"><i></i><i></i><i></i></span>';
+
+            row.appendChild(avatar);
+            row.appendChild(bubble);
+            messages.appendChild(row);
+            messages.scrollTop = messages.scrollHeight;
+            return row;
+        }
+
+        function setWaitingState(isWaiting) {
+            isWaitingForBot = isWaiting;
+            input.disabled = isWaiting;
+            sendButton.disabled = isWaiting;
+            quickButtons.forEach(button => {
+                button.disabled = isWaiting;
+            });
+            sendButton.textContent = isWaiting ? 'Waiting...' : 'Send';
+        }
+
+        async function sendMessage(text) {
+            if (isWaitingForBot) return;
+
+            const message = text.trim();
+            if (!message) return;
+
+            clearSuggestionRows();
+            addMessage(message, 'user');
+            input.value = '';
+            setWaitingState(true);
+            const typingBubble = addTypingBubble();
+
+            try {
+                const minimumTypingDelay = new Promise(resolve => setTimeout(resolve, 1200));
+                const responsePromise = fetch('/chatbot', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ message })
+                });
+                const [response] = await Promise.all([responsePromise, minimumTypingDelay]);
+                const data = await response.json();
+                typingBubble.remove();
+                addMessage(data.response, 'bot');
+                if (data.suggestions && data.suggestions.length > 0) {
+                    addSuggestionButtons(data.suggestions);
+                }
+            } catch (error) {
+                typingBubble.remove();
+                addMessage('Sorry, I could not answer right now. Please try again.', 'bot');
+            } finally {
+                setWaitingState(false);
+                input.focus();
+            }
+        }
+
+        function sendQuick(text) {
+            if (isWaitingForBot) return;
+            sendMessage(text);
+        }
+
+        form.addEventListener('submit', function(event) {
+            event.preventDefault();
+            sendMessage(input.value);
+        });
+
+        function resetMessages(showWelcome) {
+            messages.innerHTML = '';
+            if (showWelcome) {
+                addMessage(welcomeMessage, 'bot');
+            }
+            setWaitingState(false);
+        }
+
+        function openModal(title, message, action) {
+            modalTitle.textContent = title;
+            modalMessage.textContent = message;
+            pendingAction = action;
+            modal.classList.add('is-open');
+            modal.setAttribute('aria-hidden', 'false');
+        }
+
+        function closeModal() {
+            modal.classList.remove('is-open');
+            modal.setAttribute('aria-hidden', 'true');
+            pendingAction = null;
+        }
+
+        async function confirmModalAction() {
+            if (pendingAction === 'clear') {
+                await fetch('/clear-chat', { method: 'POST' });
+                resetMessages(false);
+            }
+
+            if (pendingAction === 'new') {
+                await fetch('/new-chat', { method: 'POST' });
+                resetMessages(true);
+            }
+
+            closeModal();
+            input.focus();
+        }
+
+        function requestClearChat() {
+            openModal(
+                'Clear Chat',
+                'Are you sure you want to clear this chat? This will remove the current conversation only.',
+                'clear'
+            );
+        }
+
+        function requestNewChat() {
+            openModal(
+                'New Chat',
+                'Start a new chat? Your current conversation will be removed.',
+                'new'
+            );
+        }
+    </script>
+</body>
+</html>

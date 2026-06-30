@@ -1,0 +1,2304 @@
+{
+  "tests": [
+    {
+      "question": "What was pre-colonial Philippines like",
+      "expected_topic": "Pre-colonial Philippines",
+      "expected_answer_contains": [
+        "Pre-colonial",
+        "Philippines",
+        "refers"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "Describe the Philippines before Spain",
+      "expected_topic": "Pre-colonial Philippines",
+      "expected_answer_contains": [
+        "Pre-colonial",
+        "Philippines",
+        "refers"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "How did early Filipinos live",
+      "expected_topic": "Pre-colonial Philippines",
+      "expected_answer_contains": [
+        "Pre-colonial",
+        "Philippines",
+        "refers"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "Tell me about precolonial society",
+      "expected_topic": "Pre-colonial Philippines",
+      "expected_answer_contains": [
+        "Pre-colonial",
+        "Philippines",
+        "refers"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "Before Spanish colonization Philippines",
+      "expected_topic": "Pre-colonial Philippines",
+      "expected_answer_contains": [
+        "Pre-colonial",
+        "Philippines",
+        "refers"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "What is the barangay system",
+      "expected_topic": "Barangay system",
+      "expected_answer_contains": [
+        "barangay",
+        "system",
+        "basic"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "What was a barangay before",
+      "expected_topic": "Barangay system",
+      "expected_answer_contains": [
+        "barangay",
+        "system",
+        "basic"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "Who led the barangay",
+      "expected_topic": "Barangay system",
+      "expected_answer_contains": [
+        "barangay",
+        "system",
+        "basic"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "Explain barangay in precolonial Philippines",
+      "expected_topic": "Barangay system",
+      "expected_answer_contains": [
+        "barangay",
+        "system",
+        "basic"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "Datu and barangay",
+      "expected_topic": "Barangay system",
+      "expected_answer_contains": [
+        "barangay",
+        "system",
+        "basic"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "What is Baybayin",
+      "expected_topic": "Baybayin",
+      "expected_answer_contains": [
+        "Baybayin",
+        "pre-colonial",
+        "writing"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "Did early Filipinos have writing",
+      "expected_topic": "Baybayin",
+      "expected_answer_contains": [
+        "Baybayin",
+        "pre-colonial",
+        "writing"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "Old Filipino writing system",
+      "expected_topic": "Baybayin",
+      "expected_answer_contains": [
+        "Baybayin",
+        "pre-colonial",
+        "writing"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "Explain Baybayin",
+      "expected_topic": "Baybayin",
+      "expected_answer_contains": [
+        "Baybayin",
+        "pre-colonial",
+        "writing"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "Ancient writing in the Philippines",
+      "expected_topic": "Baybayin",
+      "expected_answer_contains": [
+        "Baybayin",
+        "pre-colonial",
+        "writing"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "Who is Ferdinand Magellan",
+      "expected_topic": "Ferdinand Magellan",
+      "expected_answer_contains": [
+        "Ferdinand",
+        "Magellan",
+        "Portuguese"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "When did Magellan arrive in the Philippines",
+      "expected_topic": "Ferdinand Magellan",
+      "expected_answer_contains": [
+        "Ferdinand",
+        "Magellan",
+        "Portuguese"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "Magellan Philippines",
+      "expected_topic": "Ferdinand Magellan",
+      "expected_answer_contains": [
+        "Ferdinand",
+        "Magellan",
+        "Portuguese"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "What did Magellan do in the Philippines",
+      "expected_topic": "Ferdinand Magellan",
+      "expected_answer_contains": [
+        "Ferdinand",
+        "Magellan",
+        "Portuguese"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "Who arrived in 1521 Philippines",
+      "expected_topic": "Ferdinand Magellan",
+      "expected_answer_contains": [
+        "Ferdinand",
+        "Magellan",
+        "Portuguese"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "Who is Lapu-Lapu",
+      "expected_topic": "Lapu-Lapu and the Battle of Mactan",
+      "expected_answer_contains": [
+        "Lapu-Lapu",
+        "local",
+        "leader"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "What happened in the Battle of Mactan",
+      "expected_topic": "Lapu-Lapu and the Battle of Mactan",
+      "expected_answer_contains": [
+        "Lapu-Lapu",
+        "local",
+        "leader"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "Battle of Mactan",
+      "expected_topic": "Lapu-Lapu and the Battle of Mactan",
+      "expected_answer_contains": [
+        "Lapu-Lapu",
+        "local",
+        "leader"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "Why is Lapu-Lapu important",
+      "expected_topic": "Lapu-Lapu and the Battle of Mactan",
+      "expected_answer_contains": [
+        "Lapu-Lapu",
+        "local",
+        "leader"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "Who defeated Magellan",
+      "expected_topic": "Lapu-Lapu and the Battle of Mactan",
+      "expected_answer_contains": [
+        "Lapu-Lapu",
+        "local",
+        "leader"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "When did Spain colonize the Philippines",
+      "expected_topic": "Spanish colonization",
+      "expected_answer_contains": [
+        "Spanish",
+        "colonization",
+        "began"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "Spanish period in the Philippines",
+      "expected_topic": "Spanish colonization",
+      "expected_answer_contains": [
+        "Spanish",
+        "colonization",
+        "began"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "How long did Spain rule the Philippines",
+      "expected_topic": "Spanish colonization",
+      "expected_answer_contains": [
+        "Spanish",
+        "colonization",
+        "began"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "Explain Spanish colonization",
+      "expected_topic": "Spanish colonization",
+      "expected_answer_contains": [
+        "Spanish",
+        "colonization",
+        "began"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "Spanish rule Philippines",
+      "expected_topic": "Spanish colonization",
+      "expected_answer_contains": [
+        "Spanish",
+        "colonization",
+        "began"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "Who is Miguel Lopez de Legazpi",
+      "expected_topic": "Miguel Lopez de Legazpi and Manila",
+      "expected_answer_contains": [
+        "Miguel",
+        "Lopez",
+        "Legazpi"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "Who founded Spanish Manila",
+      "expected_topic": "Miguel Lopez de Legazpi and Manila",
+      "expected_answer_contains": [
+        "Miguel",
+        "Lopez",
+        "Legazpi"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "Legazpi Philippines",
+      "expected_topic": "Miguel Lopez de Legazpi and Manila",
+      "expected_answer_contains": [
+        "Miguel",
+        "Lopez",
+        "Legazpi"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "When was Manila established by Spain",
+      "expected_topic": "Miguel Lopez de Legazpi and Manila",
+      "expected_answer_contains": [
+        "Miguel",
+        "Lopez",
+        "Legazpi"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "First Spanish governor Philippines",
+      "expected_topic": "Miguel Lopez de Legazpi and Manila",
+      "expected_answer_contains": [
+        "Miguel",
+        "Lopez",
+        "Legazpi"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "What is the galleon trade",
+      "expected_topic": "Manila-Acapulco Galleon Trade",
+      "expected_answer_contains": [
+        "Manila-Acapulco",
+        "Galleon",
+        "Trade"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "Explain Manila Acapulco trade",
+      "expected_topic": "Manila-Acapulco Galleon Trade",
+      "expected_answer_contains": [
+        "Manila-Acapulco",
+        "Galleon",
+        "Trade"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "What was traded in galleon trade",
+      "expected_topic": "Manila-Acapulco Galleon Trade",
+      "expected_answer_contains": [
+        "Manila-Acapulco",
+        "Galleon",
+        "Trade"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "Galleon trade Philippines",
+      "expected_topic": "Manila-Acapulco Galleon Trade",
+      "expected_answer_contains": [
+        "Manila-Acapulco",
+        "Galleon",
+        "Trade"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "Why was galleon trade important",
+      "expected_topic": "Manila-Acapulco Galleon Trade",
+      "expected_answer_contains": [
+        "Manila-Acapulco",
+        "Galleon",
+        "Trade"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "What is encomienda",
+      "expected_topic": "Encomienda and tribute",
+      "expected_answer_contains": [
+        "encomienda",
+        "system",
+        "allowed"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "What is tribute during Spanish period",
+      "expected_topic": "Encomienda and tribute",
+      "expected_answer_contains": [
+        "encomienda",
+        "system",
+        "allowed"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "Explain polo y servicio",
+      "expected_topic": "Encomienda and tribute",
+      "expected_answer_contains": [
+        "encomienda",
+        "system",
+        "allowed"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "Spanish taxes Philippines",
+      "expected_topic": "Encomienda and tribute",
+      "expected_answer_contains": [
+        "encomienda",
+        "system",
+        "allowed"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "What did Filipinos pay during Spanish period",
+      "expected_topic": "Encomienda and tribute",
+      "expected_answer_contains": [
+        "encomienda",
+        "system",
+        "allowed"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "How did Christianity spread in the Philippines",
+      "expected_topic": "Christianity during Spanish period",
+      "expected_answer_contains": [
+        "Christianity",
+        "spread",
+        "Philippines"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "Religion during Spanish period",
+      "expected_topic": "Christianity during Spanish period",
+      "expected_answer_contains": [
+        "Christianity",
+        "spread",
+        "Philippines"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "Why is Philippines mostly Catholic",
+      "expected_topic": "Christianity during Spanish period",
+      "expected_answer_contains": [
+        "Christianity",
+        "spread",
+        "Philippines"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "Spanish missionaries Philippines",
+      "expected_topic": "Christianity during Spanish period",
+      "expected_answer_contains": [
+        "Christianity",
+        "spread",
+        "Philippines"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "Christianization Philippines",
+      "expected_topic": "Christianity during Spanish period",
+      "expected_answer_contains": [
+        "Christianity",
+        "spread",
+        "Philippines"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "What were early revolts against Spain",
+      "expected_topic": "Early revolts against Spain",
+      "expected_answer_contains": [
+        "Early",
+        "revolts",
+        "against"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "Filipino revolts during Spanish period",
+      "expected_topic": "Early revolts against Spain",
+      "expected_answer_contains": [
+        "Early",
+        "revolts",
+        "against"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "Why did Filipinos revolt against Spain",
+      "expected_topic": "Early revolts against Spain",
+      "expected_answer_contains": [
+        "Early",
+        "revolts",
+        "against"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "Early resistance to Spanish rule",
+      "expected_topic": "Early revolts against Spain",
+      "expected_answer_contains": [
+        "Early",
+        "revolts",
+        "against"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "Spanish period uprisings",
+      "expected_topic": "Early revolts against Spain",
+      "expected_answer_contains": [
+        "Early",
+        "revolts",
+        "against"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "Who are GomBurZa",
+      "expected_topic": "GomBurZa",
+      "expected_answer_contains": [
+        "GomBurZa",
+        "refers",
+        "Fathers"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "What happened to Gomez Burgos and Zamora",
+      "expected_topic": "GomBurZa",
+      "expected_answer_contains": [
+        "GomBurZa",
+        "refers",
+        "Fathers"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "Why is GomBurZa important",
+      "expected_topic": "GomBurZa",
+      "expected_answer_contains": [
+        "GomBurZa",
+        "refers",
+        "Fathers"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "Gomburza meaning",
+      "expected_topic": "GomBurZa",
+      "expected_answer_contains": [
+        "GomBurZa",
+        "refers",
+        "Fathers"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "GomBurZa and nationalism",
+      "expected_topic": "GomBurZa",
+      "expected_answer_contains": [
+        "GomBurZa",
+        "refers",
+        "Fathers"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "What is the Propaganda Movement",
+      "expected_topic": "Propaganda Movement",
+      "expected_answer_contains": [
+        "Propaganda",
+        "Movement",
+        "reform"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "Who were the propagandists",
+      "expected_topic": "Propaganda Movement",
+      "expected_answer_contains": [
+        "Propaganda",
+        "Movement",
+        "reform"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "Explain La Solidaridad",
+      "expected_topic": "Propaganda Movement",
+      "expected_answer_contains": [
+        "Propaganda",
+        "Movement",
+        "reform"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "What did reformists want",
+      "expected_topic": "Propaganda Movement",
+      "expected_answer_contains": [
+        "Propaganda",
+        "Movement",
+        "reform"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "Propaganda movement Philippines",
+      "expected_topic": "Propaganda Movement",
+      "expected_answer_contains": [
+        "Propaganda",
+        "Movement",
+        "reform"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "Who is Jose Rizal",
+      "expected_topic": "Jose Rizal",
+      "expected_answer_contains": [
+        "Jose",
+        "Protasio",
+        "Rizal"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "Why is Rizal a national hero",
+      "expected_topic": "Jose Rizal",
+      "expected_answer_contains": [
+        "Jose",
+        "Protasio",
+        "Rizal"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "Tell me about Jose Rizal",
+      "expected_topic": "Jose Rizal",
+      "expected_answer_contains": [
+        "Jose",
+        "Protasio",
+        "Rizal"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "Jose Rizal contribution",
+      "expected_topic": "Jose Rizal",
+      "expected_answer_contains": [
+        "Jose",
+        "Protasio",
+        "Rizal"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "What did Rizal do",
+      "expected_topic": "Jose Rizal",
+      "expected_answer_contains": [
+        "Jose",
+        "Protasio",
+        "Rizal"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "What is Noli Me Tangere",
+      "expected_topic": "Noli Me Tangere",
+      "expected_answer_contains": [
+        "Noli",
+        "Tangere",
+        "Jose"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "Who wrote Noli Me Tangere",
+      "expected_topic": "Noli Me Tangere",
+      "expected_answer_contains": [
+        "Noli",
+        "Tangere",
+        "Jose"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "Noli Me Tangere summary",
+      "expected_topic": "Noli Me Tangere",
+      "expected_answer_contains": [
+        "Noli",
+        "Tangere",
+        "Jose"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "Why is Noli important",
+      "expected_topic": "Noli Me Tangere",
+      "expected_answer_contains": [
+        "Noli",
+        "Tangere",
+        "Jose"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "Rizal first novel",
+      "expected_topic": "Noli Me Tangere",
+      "expected_answer_contains": [
+        "Noli",
+        "Tangere",
+        "Jose"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "What is El Filibusterismo",
+      "expected_topic": "El Filibusterismo",
+      "expected_answer_contains": [
+        "Filibusterismo",
+        "Jose",
+        "Rizal's"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "Who wrote El Filibusterismo",
+      "expected_topic": "El Filibusterismo",
+      "expected_answer_contains": [
+        "Filibusterismo",
+        "Jose",
+        "Rizal's"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "El Fili summary",
+      "expected_topic": "El Filibusterismo",
+      "expected_answer_contains": [
+        "Filibusterismo",
+        "Jose",
+        "Rizal's"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "Why is El Filibusterismo important",
+      "expected_topic": "El Filibusterismo",
+      "expected_answer_contains": [
+        "Filibusterismo",
+        "Jose",
+        "Rizal's"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "Rizal second novel",
+      "expected_topic": "El Filibusterismo",
+      "expected_answer_contains": [
+        "Filibusterismo",
+        "Jose",
+        "Rizal's"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "What is La Liga Filipina",
+      "expected_topic": "La Liga Filipina",
+      "expected_answer_contains": [
+        "Liga",
+        "Filipina",
+        "organization"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "Who founded La Liga Filipina",
+      "expected_topic": "La Liga Filipina",
+      "expected_answer_contains": [
+        "Liga",
+        "Filipina",
+        "organization"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "Purpose of La Liga Filipina",
+      "expected_topic": "La Liga Filipina",
+      "expected_answer_contains": [
+        "Liga",
+        "Filipina",
+        "organization"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "Rizal organization",
+      "expected_topic": "La Liga Filipina",
+      "expected_answer_contains": [
+        "Liga",
+        "Filipina",
+        "organization"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "La Liga Filipina history",
+      "expected_topic": "La Liga Filipina",
+      "expected_answer_contains": [
+        "Liga",
+        "Filipina",
+        "organization"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "What is the Katipunan",
+      "expected_topic": "Katipunan",
+      "expected_answer_contains": [
+        "Katipunan",
+        "secret",
+        "revolutionary"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "Who founded the Katipunan",
+      "expected_topic": "Katipunan",
+      "expected_answer_contains": [
+        "Katipunan",
+        "secret",
+        "revolutionary"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "KKK Philippines history",
+      "expected_topic": "Katipunan",
+      "expected_answer_contains": [
+        "Katipunan",
+        "secret",
+        "revolutionary"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "Explain Katipunan",
+      "expected_topic": "Katipunan",
+      "expected_answer_contains": [
+        "Katipunan",
+        "secret",
+        "revolutionary"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "What was the goal of Katipunan",
+      "expected_topic": "Katipunan",
+      "expected_answer_contains": [
+        "Katipunan",
+        "secret",
+        "revolutionary"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "Who is Andres Bonifacio",
+      "expected_topic": "Andres Bonifacio",
+      "expected_answer_contains": [
+        "Andres",
+        "Bonifacio",
+        "founders"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "Why is Bonifacio important",
+      "expected_topic": "Andres Bonifacio",
+      "expected_answer_contains": [
+        "Andres",
+        "Bonifacio",
+        "founders"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "Father of Philippine Revolution",
+      "expected_topic": "Andres Bonifacio",
+      "expected_answer_contains": [
+        "Andres",
+        "Bonifacio",
+        "founders"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "Andres Bonifacio contribution",
+      "expected_topic": "Andres Bonifacio",
+      "expected_answer_contains": [
+        "Andres",
+        "Bonifacio",
+        "founders"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "Supremo of Katipunan",
+      "expected_topic": "Andres Bonifacio",
+      "expected_answer_contains": [
+        "Andres",
+        "Bonifacio",
+        "founders"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "Who is Emilio Aguinaldo",
+      "expected_topic": "Emilio Aguinaldo",
+      "expected_answer_contains": [
+        "Emilio",
+        "Aguinaldo",
+        "revolutionary"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "First president of the Philippines",
+      "expected_topic": "Emilio Aguinaldo",
+      "expected_answer_contains": [
+        "Emilio",
+        "Aguinaldo",
+        "revolutionary"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "Aguinaldo contribution",
+      "expected_topic": "Emilio Aguinaldo",
+      "expected_answer_contains": [
+        "Emilio",
+        "Aguinaldo",
+        "revolutionary"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "Emilio Aguinaldo history",
+      "expected_topic": "Emilio Aguinaldo",
+      "expected_answer_contains": [
+        "Emilio",
+        "Aguinaldo",
+        "revolutionary"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "Who declared Philippine independence",
+      "expected_topic": "Emilio Aguinaldo",
+      "expected_answer_contains": [
+        "Emilio",
+        "Aguinaldo",
+        "revolutionary"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "What is Cry of Pugad Lawin",
+      "expected_topic": "Cry of Pugad Lawin",
+      "expected_answer_contains": [
+        "Pugad",
+        "Lawin",
+        "commonly"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "What happened in Pugad Lawin",
+      "expected_topic": "Cry of Pugad Lawin",
+      "expected_answer_contains": [
+        "Pugad",
+        "Lawin",
+        "commonly"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "Tearing of cedulas",
+      "expected_topic": "Cry of Pugad Lawin",
+      "expected_answer_contains": [
+        "Pugad",
+        "Lawin",
+        "commonly"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "Start of Philippine Revolution",
+      "expected_topic": "Cry of Pugad Lawin",
+      "expected_answer_contains": [
+        "Pugad",
+        "Lawin",
+        "commonly"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "Cry of Balintawak",
+      "expected_topic": "Cry of Pugad Lawin",
+      "expected_answer_contains": [
+        "Pugad",
+        "Lawin",
+        "commonly"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "What is the Philippine Revolution",
+      "expected_topic": "Philippine Revolution",
+      "expected_answer_contains": [
+        "Philippine",
+        "Revolution",
+        "began"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "When did the Philippine Revolution start",
+      "expected_topic": "Philippine Revolution",
+      "expected_answer_contains": [
+        "Philippine",
+        "Revolution",
+        "began"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "Why did Filipinos revolt against Spain",
+      "expected_topic": "Philippine Revolution",
+      "expected_answer_contains": [
+        "Philippine",
+        "Revolution",
+        "began"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "Philippine Revolution 1896",
+      "expected_topic": "Philippine Revolution",
+      "expected_answer_contains": [
+        "Philippine",
+        "Revolution",
+        "began"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "Explain the revolution against Spain",
+      "expected_topic": "Philippine Revolution",
+      "expected_answer_contains": [
+        "Philippine",
+        "Revolution",
+        "began"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "What is Pact of Biak-na-Bato",
+      "expected_topic": "Pact of Biak-na-Bato",
+      "expected_answer_contains": [
+        "Pact",
+        "Biak-na-Bato",
+        "agreement"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "Biak na Bato agreement",
+      "expected_topic": "Pact of Biak-na-Bato",
+      "expected_answer_contains": [
+        "Pact",
+        "Biak-na-Bato",
+        "agreement"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "What happened in Biak na Bato",
+      "expected_topic": "Pact of Biak-na-Bato",
+      "expected_answer_contains": [
+        "Pact",
+        "Biak-na-Bato",
+        "agreement"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "Aguinaldo exile Hong Kong",
+      "expected_topic": "Pact of Biak-na-Bato",
+      "expected_answer_contains": [
+        "Pact",
+        "Biak-na-Bato",
+        "agreement"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "Biak na Bato history",
+      "expected_topic": "Pact of Biak-na-Bato",
+      "expected_answer_contains": [
+        "Pact",
+        "Biak-na-Bato",
+        "agreement"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "When was Philippine independence declared",
+      "expected_topic": "Philippine Independence Day 1898",
+      "expected_answer_contains": [
+        "Philippine",
+        "independence",
+        "declared"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "Where was Philippine independence declared",
+      "expected_topic": "Philippine Independence Day 1898",
+      "expected_answer_contains": [
+        "Philippine",
+        "independence",
+        "declared"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "June 12 1898",
+      "expected_topic": "Philippine Independence Day 1898",
+      "expected_answer_contains": [
+        "Philippine",
+        "independence",
+        "declared"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "Philippine Independence Day history",
+      "expected_topic": "Philippine Independence Day 1898",
+      "expected_answer_contains": [
+        "Philippine",
+        "independence",
+        "declared"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "Declaration of independence Philippines",
+      "expected_topic": "Philippine Independence Day 1898",
+      "expected_answer_contains": [
+        "Philippine",
+        "independence",
+        "declared"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "What is the meaning of the Philippine flag",
+      "expected_topic": "Philippine flag",
+      "expected_answer_contains": [
+        "Philippine",
+        "flag",
+        "became"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "Who made the Philippine flag",
+      "expected_topic": "Philippine flag",
+      "expected_answer_contains": [
+        "Philippine",
+        "flag",
+        "became"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "Philippine flag history",
+      "expected_topic": "Philippine flag",
+      "expected_answer_contains": [
+        "Philippine",
+        "flag",
+        "became"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "Meaning of sun and stars",
+      "expected_topic": "Philippine flag",
+      "expected_answer_contains": [
+        "Philippine",
+        "flag",
+        "became"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "Why is the Philippine flag important",
+      "expected_topic": "Philippine flag",
+      "expected_answer_contains": [
+        "Philippine",
+        "flag",
+        "became"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "What is Malolos Congress",
+      "expected_topic": "Malolos Congress",
+      "expected_answer_contains": [
+        "Malolos",
+        "Congress",
+        "opened"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "Why was Malolos Congress important",
+      "expected_topic": "Malolos Congress",
+      "expected_answer_contains": [
+        "Malolos",
+        "Congress",
+        "opened"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "Malolos Congress history",
+      "expected_topic": "Malolos Congress",
+      "expected_answer_contains": [
+        "Malolos",
+        "Congress",
+        "opened"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "First Philippine congress",
+      "expected_topic": "Malolos Congress",
+      "expected_answer_contains": [
+        "Malolos",
+        "Congress",
+        "opened"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "What happened in Malolos",
+      "expected_topic": "Malolos Congress",
+      "expected_answer_contains": [
+        "Malolos",
+        "Congress",
+        "opened"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "What is the Malolos Constitution",
+      "expected_topic": "Malolos Constitution",
+      "expected_answer_contains": [
+        "Malolos",
+        "Constitution",
+        "approved"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "When was Malolos Constitution made",
+      "expected_topic": "Malolos Constitution",
+      "expected_answer_contains": [
+        "Malolos",
+        "Constitution",
+        "approved"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "First constitution of the Philippines",
+      "expected_topic": "Malolos Constitution",
+      "expected_answer_contains": [
+        "Malolos",
+        "Constitution",
+        "approved"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "Malolos Constitution importance",
+      "expected_topic": "Malolos Constitution",
+      "expected_answer_contains": [
+        "Malolos",
+        "Constitution",
+        "approved"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "Explain Malolos Constitution",
+      "expected_topic": "Malolos Constitution",
+      "expected_answer_contains": [
+        "Malolos",
+        "Constitution",
+        "approved"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "What is the First Philippine Republic",
+      "expected_topic": "First Philippine Republic",
+      "expected_answer_contains": [
+        "First",
+        "Philippine",
+        "Republic"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "When was the First Philippine Republic established",
+      "expected_topic": "First Philippine Republic",
+      "expected_answer_contains": [
+        "First",
+        "Philippine",
+        "Republic"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "Malolos Republic",
+      "expected_topic": "First Philippine Republic",
+      "expected_answer_contains": [
+        "First",
+        "Philippine",
+        "Republic"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "Who was president of the First Republic",
+      "expected_topic": "First Philippine Republic",
+      "expected_answer_contains": [
+        "First",
+        "Philippine",
+        "Republic"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "First republic Philippines",
+      "expected_topic": "First Philippine Republic",
+      "expected_answer_contains": [
+        "First",
+        "Philippine",
+        "Republic"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "What is Treaty of Paris 1898",
+      "expected_topic": "Treaty of Paris 1898",
+      "expected_answer_contains": [
+        "Treaty",
+        "Paris",
+        "signed"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "Why did America get the Philippines",
+      "expected_topic": "Treaty of Paris 1898",
+      "expected_answer_contains": [
+        "Treaty",
+        "Paris",
+        "signed"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "Spain sold Philippines to US",
+      "expected_topic": "Treaty of Paris 1898",
+      "expected_answer_contains": [
+        "Treaty",
+        "Paris",
+        "signed"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "Treaty of Paris Philippines",
+      "expected_topic": "Treaty of Paris 1898",
+      "expected_answer_contains": [
+        "Treaty",
+        "Paris",
+        "signed"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "End of Spanish American War Philippines",
+      "expected_topic": "Treaty of Paris 1898",
+      "expected_answer_contains": [
+        "Treaty",
+        "Paris",
+        "signed"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "What is the Philippine-American War",
+      "expected_topic": "Philippine-American War",
+      "expected_answer_contains": [
+        "Philippine-American",
+        "began",
+        "February"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "When did Philippine American War start",
+      "expected_topic": "Philippine-American War",
+      "expected_answer_contains": [
+        "Philippine-American",
+        "began",
+        "February"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "Why did Filipinos fight Americans",
+      "expected_topic": "Philippine-American War",
+      "expected_answer_contains": [
+        "Philippine-American",
+        "began",
+        "February"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "Philippine American war history",
+      "expected_topic": "Philippine-American War",
+      "expected_answer_contains": [
+        "Philippine-American",
+        "began",
+        "February"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "War between Philippines and America",
+      "expected_topic": "Philippine-American War",
+      "expected_answer_contains": [
+        "Philippine-American",
+        "began",
+        "February"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "What happened during American period",
+      "expected_topic": "American period",
+      "expected_answer_contains": [
+        "American",
+        "period",
+        "began"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "American colonization Philippines",
+      "expected_topic": "American period",
+      "expected_answer_contains": [
+        "American",
+        "period",
+        "began"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "US period in the Philippines",
+      "expected_topic": "American period",
+      "expected_answer_contains": [
+        "American",
+        "period",
+        "began"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "How did America change the Philippines",
+      "expected_topic": "American period",
+      "expected_answer_contains": [
+        "American",
+        "period",
+        "began"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "American rule Philippines",
+      "expected_topic": "American period",
+      "expected_answer_contains": [
+        "American",
+        "period",
+        "began"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "Who are the Thomasites",
+      "expected_topic": "Thomasites",
+      "expected_answer_contains": [
+        "Thomasites",
+        "American",
+        "teachers"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "What did Thomasites do",
+      "expected_topic": "Thomasites",
+      "expected_answer_contains": [
+        "Thomasites",
+        "American",
+        "teachers"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "American teachers Philippines",
+      "expected_topic": "Thomasites",
+      "expected_answer_contains": [
+        "Thomasites",
+        "American",
+        "teachers"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "Thomasites history",
+      "expected_topic": "Thomasites",
+      "expected_answer_contains": [
+        "Thomasites",
+        "American",
+        "teachers"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "Education during American period",
+      "expected_topic": "Thomasites",
+      "expected_answer_contains": [
+        "Thomasites",
+        "American",
+        "teachers"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "How did education change during American period",
+      "expected_topic": "Public education under America",
+      "expected_answer_contains": [
+        "Public",
+        "education",
+        "expanded"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "Public school system Philippines",
+      "expected_topic": "Public education under America",
+      "expected_answer_contains": [
+        "Public",
+        "education",
+        "expanded"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "Education under American rule",
+      "expected_topic": "Public education under America",
+      "expected_answer_contains": [
+        "Public",
+        "education",
+        "expanded"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "Why was English taught in Philippines",
+      "expected_topic": "Public education under America",
+      "expected_answer_contains": [
+        "Public",
+        "education",
+        "expanded"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "American education Philippines",
+      "expected_topic": "Public education under America",
+      "expected_answer_contains": [
+        "Public",
+        "education",
+        "expanded"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "What is the Commonwealth period",
+      "expected_topic": "Commonwealth of the Philippines",
+      "expected_answer_contains": [
+        "Commonwealth",
+        "Philippines",
+        "established"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "When was Commonwealth established",
+      "expected_topic": "Commonwealth of the Philippines",
+      "expected_answer_contains": [
+        "Commonwealth",
+        "Philippines",
+        "established"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "Philippine Commonwealth",
+      "expected_topic": "Commonwealth of the Philippines",
+      "expected_answer_contains": [
+        "Commonwealth",
+        "Philippines",
+        "established"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "Who led the Commonwealth",
+      "expected_topic": "Commonwealth of the Philippines",
+      "expected_answer_contains": [
+        "Commonwealth",
+        "Philippines",
+        "established"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "Commonwealth government Philippines",
+      "expected_topic": "Commonwealth of the Philippines",
+      "expected_answer_contains": [
+        "Commonwealth",
+        "Philippines",
+        "established"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "Who is Manuel Quezon",
+      "expected_topic": "Manuel L. Quezon",
+      "expected_answer_contains": [
+        "Manuel",
+        "Quezon",
+        "first"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "What did Quezon do",
+      "expected_topic": "Manuel L. Quezon",
+      "expected_answer_contains": [
+        "Manuel",
+        "Quezon",
+        "first"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "Father of national language",
+      "expected_topic": "Manuel L. Quezon",
+      "expected_answer_contains": [
+        "Manuel",
+        "Quezon",
+        "first"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "First Commonwealth president",
+      "expected_topic": "Manuel L. Quezon",
+      "expected_answer_contains": [
+        "Manuel",
+        "Quezon",
+        "first"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "Manuel L Quezon contribution",
+      "expected_topic": "Manuel L. Quezon",
+      "expected_answer_contains": [
+        "Manuel",
+        "Quezon",
+        "first"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "What happened to the Philippines in World War II",
+      "expected_topic": "World War II in the Philippines",
+      "expected_answer_contains": [
+        "World",
+        "reached",
+        "Philippines"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "World War 2 Philippines",
+      "expected_topic": "World War II in the Philippines",
+      "expected_answer_contains": [
+        "World",
+        "reached",
+        "Philippines"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "Japanese invasion Philippines",
+      "expected_topic": "World War II in the Philippines",
+      "expected_answer_contains": [
+        "World",
+        "reached",
+        "Philippines"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "Philippines during WW2",
+      "expected_topic": "World War II in the Philippines",
+      "expected_answer_contains": [
+        "World",
+        "reached",
+        "Philippines"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "When did Japan occupy the Philippines",
+      "expected_topic": "World War II in the Philippines",
+      "expected_answer_contains": [
+        "World",
+        "reached",
+        "Philippines"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "What was Japanese occupation",
+      "expected_topic": "Japanese occupation",
+      "expected_answer_contains": [
+        "Japanese",
+        "occupation",
+        "Philippines"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "Philippines under Japan",
+      "expected_topic": "Japanese occupation",
+      "expected_answer_contains": [
+        "Japanese",
+        "occupation",
+        "Philippines"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "Japanese period Philippines",
+      "expected_topic": "Japanese occupation",
+      "expected_answer_contains": [
+        "Japanese",
+        "occupation",
+        "Philippines"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "Life during Japanese occupation",
+      "expected_topic": "Japanese occupation",
+      "expected_answer_contains": [
+        "Japanese",
+        "occupation",
+        "Philippines"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "Japanese occupation history Philippines",
+      "expected_topic": "Japanese occupation",
+      "expected_answer_contains": [
+        "Japanese",
+        "occupation",
+        "Philippines"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "What is the Third Republic",
+      "expected_topic": "Third Philippine Republic",
+      "expected_answer_contains": [
+        "Third",
+        "Philippine",
+        "Republic"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "When did Philippines become independent from US",
+      "expected_topic": "Third Philippine Republic",
+      "expected_answer_contains": [
+        "Third",
+        "Philippine",
+        "Republic"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "July 4 1946 Philippines",
+      "expected_topic": "Third Philippine Republic",
+      "expected_answer_contains": [
+        "Third",
+        "Philippine",
+        "Republic"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "Post war republic Philippines",
+      "expected_topic": "Third Philippine Republic",
+      "expected_answer_contains": [
+        "Third",
+        "Philippine",
+        "Republic"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "Third Republic history",
+      "expected_topic": "Third Philippine Republic",
+      "expected_answer_contains": [
+        "Third",
+        "Philippine",
+        "Republic"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "What is Martial Law in the Philippines",
+      "expected_topic": "Martial Law in the Philippines",
+      "expected_answer_contains": [
+        "Martial",
+        "declared",
+        "Ferdinand"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "When was Martial Law declared",
+      "expected_topic": "Martial Law in the Philippines",
+      "expected_answer_contains": [
+        "Martial",
+        "declared",
+        "Ferdinand"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "Martial Law Marcos",
+      "expected_topic": "Martial Law in the Philippines",
+      "expected_answer_contains": [
+        "Martial",
+        "declared",
+        "Ferdinand"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "Explain Martial Law period",
+      "expected_topic": "Martial Law in the Philippines",
+      "expected_answer_contains": [
+        "Martial",
+        "declared",
+        "Ferdinand"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "Philippines Martial Law history",
+      "expected_topic": "Martial Law in the Philippines",
+      "expected_answer_contains": [
+        "Martial",
+        "declared",
+        "Ferdinand"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "What is EDSA People Power",
+      "expected_topic": "EDSA People Power Revolution",
+      "expected_answer_contains": [
+        "EDSA",
+        "People",
+        "Power"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "What happened in 1986 Philippines",
+      "expected_topic": "EDSA People Power Revolution",
+      "expected_answer_contains": [
+        "EDSA",
+        "People",
+        "Power"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "People Power Revolution",
+      "expected_topic": "EDSA People Power Revolution",
+      "expected_answer_contains": [
+        "EDSA",
+        "People",
+        "Power"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "EDSA Revolution history",
+      "expected_topic": "EDSA People Power Revolution",
+      "expected_answer_contains": [
+        "EDSA",
+        "People",
+        "Power"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "Why is EDSA important",
+      "expected_topic": "EDSA People Power Revolution",
+      "expected_answer_contains": [
+        "EDSA",
+        "People",
+        "Power"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "Who is Corazon Aquino",
+      "expected_topic": "Corazon Aquino",
+      "expected_answer_contains": [
+        "Corazon",
+        "Aquino",
+        "became"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "First woman president Philippines",
+      "expected_topic": "Corazon Aquino",
+      "expected_answer_contains": [
+        "Corazon",
+        "Aquino",
+        "became"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "Cory Aquino contribution",
+      "expected_topic": "Corazon Aquino",
+      "expected_answer_contains": [
+        "Corazon",
+        "Aquino",
+        "became"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "Corazon Aquino history",
+      "expected_topic": "Corazon Aquino",
+      "expected_answer_contains": [
+        "Corazon",
+        "Aquino",
+        "became"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "President after Marcos",
+      "expected_topic": "Corazon Aquino",
+      "expected_answer_contains": [
+        "Corazon",
+        "Aquino",
+        "became"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "Who is Apolinario Mabini",
+      "expected_topic": "Apolinario Mabini",
+      "expected_answer_contains": [
+        "Apolinario",
+        "Mabini",
+        "Filipino"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "Brains of the revolution",
+      "expected_topic": "Apolinario Mabini",
+      "expected_answer_contains": [
+        "Apolinario",
+        "Mabini",
+        "Filipino"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "Apolinario Mabini contribution",
+      "expected_topic": "Apolinario Mabini",
+      "expected_answer_contains": [
+        "Apolinario",
+        "Mabini",
+        "Filipino"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "Mabini history",
+      "expected_topic": "Apolinario Mabini",
+      "expected_answer_contains": [
+        "Apolinario",
+        "Mabini",
+        "Filipino"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "Why is Mabini important",
+      "expected_topic": "Apolinario Mabini",
+      "expected_answer_contains": [
+        "Apolinario",
+        "Mabini",
+        "Filipino"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "Who is Gabriela Silang",
+      "expected_topic": "Gabriela Silang",
+      "expected_answer_contains": [
+        "Gabriela",
+        "Silang",
+        "Filipina"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "Gabriela Silang contribution",
+      "expected_topic": "Gabriela Silang",
+      "expected_answer_contains": [
+        "Gabriela",
+        "Silang",
+        "Filipina"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "Female hero Philippines",
+      "expected_topic": "Gabriela Silang",
+      "expected_answer_contains": [
+        "Gabriela",
+        "Silang",
+        "Filipina"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "First Filipina revolutionary leader",
+      "expected_topic": "Gabriela Silang",
+      "expected_answer_contains": [
+        "Gabriela",
+        "Silang",
+        "Filipina"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "Gabriela Silang history",
+      "expected_topic": "Gabriela Silang",
+      "expected_answer_contains": [
+        "Gabriela",
+        "Silang",
+        "Filipina"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "Who is Diego Silang",
+      "expected_topic": "Diego Silang",
+      "expected_answer_contains": [
+        "Diego",
+        "Silang",
+        "revolt"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "Diego Silang revolt",
+      "expected_topic": "Diego Silang",
+      "expected_answer_contains": [
+        "Diego",
+        "Silang",
+        "revolt"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "Ilocos revolt",
+      "expected_topic": "Diego Silang",
+      "expected_answer_contains": [
+        "Diego",
+        "Silang",
+        "revolt"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "Diego Silang contribution",
+      "expected_topic": "Diego Silang",
+      "expected_answer_contains": [
+        "Diego",
+        "Silang",
+        "revolt"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "Silang rebellion",
+      "expected_topic": "Diego Silang",
+      "expected_answer_contains": [
+        "Diego",
+        "Silang",
+        "revolt"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "Who is Gregoria de Jesus",
+      "expected_topic": "Gregoria de Jesus",
+      "expected_answer_contains": [
+        "Gregoria",
+        "Jesus",
+        "known"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "Lakambini of Katipunan",
+      "expected_topic": "Gregoria de Jesus",
+      "expected_answer_contains": [
+        "Gregoria",
+        "Jesus",
+        "known"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "Gregoria de Jesus contribution",
+      "expected_topic": "Gregoria de Jesus",
+      "expected_answer_contains": [
+        "Gregoria",
+        "Jesus",
+        "known"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "Oryang history",
+      "expected_topic": "Gregoria de Jesus",
+      "expected_answer_contains": [
+        "Gregoria",
+        "Jesus",
+        "known"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "Woman in Katipunan",
+      "expected_topic": "Gregoria de Jesus",
+      "expected_answer_contains": [
+        "Gregoria",
+        "Jesus",
+        "known"
+      ],
+      "type": "supported"
+    },
+    {
+      "question": "Who won NBA Finals?",
+      "expected_status": "unsupported",
+      "type": "unsupported"
+    },
+    {
+      "question": "What is photosynthesis?",
+      "expected_status": "unsupported",
+      "type": "unsupported"
+    },
+    {
+      "question": "How do I cook pasta?",
+      "expected_status": "unsupported",
+      "type": "unsupported"
+    },
+    {
+      "question": "What is the capital of France?",
+      "expected_status": "unsupported",
+      "type": "unsupported"
+    },
+    {
+      "question": "Explain quantum computing.",
+      "expected_status": "unsupported",
+      "type": "unsupported"
+    },
+    {
+      "question": "Who is Marcos?",
+      "expected_status": "clarification",
+      "type": "ambiguous"
+    },
+    {
+      "question": "What does republic mean?",
+      "expected_status": "clarification",
+      "type": "ambiguous"
+    },
+    {
+      "question": "What happened in 1898?",
+      "expected_status": "clarification",
+      "type": "ambiguous"
+    },
+    {
+      "question": "Tell me about war in the Philippines.",
+      "expected_status": "clarification",
+      "type": "ambiguous"
+    },
+    {
+      "question": "What happened during the revolution?",
+      "expected_status": "clarification",
+      "type": "ambiguous"
+    }
+  ]
+}

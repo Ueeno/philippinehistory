@@ -1,0 +1,14 @@
+You are working on a Flask project named Philippine History Chatbot.
+Goal: make sure it runs correctly in VS Code and can answer 30 to 50 Philippine History topics from intents.json.
+
+Please do these steps:
+1. Inspect app.py, intents.json, templates/index.html, and static/style.css.
+2. Confirm that the chatbot uses intents.json as the source of answers.
+3. Run python check_dataset.py and confirm the topic count is between 30 and 50.
+4. Run python app.py and test the /chatbot endpoint using questions like:
+   - Who is Jose Rizal?
+   - What is the Katipunan?
+   - What happened in EDSA People Power?
+   - Show topics
+5. If there is an error, fix it without adding TensorFlow or heavy ML dependencies.
+6. Keep the app beginner-friendly and easy to explain for a school presentation.
